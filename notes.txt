@@ -1,8 +1,0 @@
-run these commands:
-npm install --save-dev html-webpack-plugin
-npm install --save-dev style-loader css-loader
-Web live prev: npm install --save-dev webpack-dev-server and run it by: npx webpack serve
-
-optional:
-Loading html images (src attrb of <img>): 
-npm install --save-dev html-loader
